@@ -1,1 +1,12 @@
 Welcome to the ynad wiki!
+
+## Table of contents
+
+* [Overview](https://github.com/pradyumna2905/ynad/wiki/Overview)
+* [Features](https://github.com/pradyumna2905/ynad/wiki/Features)
+    * [Add your partner](https://github.com/pradyumna2905/ynad/wiki/Add-your-partner)
+    * [Cashflow](https://github.com/pradyumna2905/ynad/wiki/Cashflow)
+    * [Bank Balances](https://github.com/pradyumna2905/ynad/wiki/Bank-Balances)
+    * [Expenses by Categories]
+* [Tech Stack](https://github.com/pradyumna2905/ynad/wiki/Tech-Stack)
+* [Caveats](https://github.com/pradyumna2905/ynad/wiki/Caveats)
