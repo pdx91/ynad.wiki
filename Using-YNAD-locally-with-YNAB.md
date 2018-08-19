@@ -28,6 +28,12 @@ It also requires basic development environment set up - For e.g. postgresql, rub
 3. Sign up using any credentials
 4. Once you are signed up, click **Connect YNAD** to start importing your YNAD data. Note that data is imported async via sidekiq workers and you may not see your results immediately. Please feel free to refresh the page in a bit and you should be able to see your YNAB data.
 
+### Sending Emails in YNAD
+Emails are sent out when trying to `Add you Partner`. YNAD by default uses [Sengrid](https://sendgrid.com/), but you can change to whatever you want.
+1. Once you sign up for Sendgrid and verify your account, set the environment variables
+    * `YNAD_SENDGRID_USERNAME` and `YNAD_SENDGRID_PASSWORD`
+2. Sendgrid is not enabled in development mode by default, but you can enable it in `config/environments/development.rb`. By default, development will use `letter_opener`. That means, when an email is sent in development, you can view the email by going to `localhost:5000/letter_opener`.
+
 
 
 
