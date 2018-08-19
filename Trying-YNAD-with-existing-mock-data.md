@@ -1,1 +1,0 @@
-# Trying YNAD with existing mock data
