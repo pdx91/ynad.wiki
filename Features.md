@@ -12,7 +12,7 @@ See how this process actually works - [Add Your Partner]()
 Get a quick glance of your net worth, current month's income and expenses.
 ![YNAD Cards](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/ynad_cards.png)
 
-### 3. Visualize spending patterns via graphs and tables
+### 3. Visualize your spending patterns through graphs and tables
 In YNAD you will be able to view the following
 1. Cashflow
 ![Cashflow](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/cashflow.png)
@@ -21,6 +21,6 @@ In YNAD you will be able to view the following
 3. Expenses by Category Group
 ![Expenses By Categories](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/expenses_by_categories.png)
 
-### 4. Pay close attention to your bank activities.
+### 4. Monitor your most recent bank activities.
 Get a list of incomes and expenses for the past week. This helps analyze if you happen to see a charge that you don't recognize. This is particularly helpful if you add your transactions to YNAB every week rather than every day.
 ![Last Week](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/last_week.png)
