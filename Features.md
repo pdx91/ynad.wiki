@@ -1,0 +1,24 @@
+YNAD (You Need A Dashboard) is primarily a read-only tool to be used in complement with [YNAB (You Need A Budget)](https://www.youneedabudget.com/). That said, YNAD essentially offers you the following:
+
+### 1. Add your partner to view each other's spendings (eventually make better spending decisions)
+You can add your partner to YNAD and view each other's dashboards.
+
+Note that in order to add your partner, your partner will need to be an active YNAB subscriber. If they are not, it is definitely a great idea and/or a perfect time to get them signed up.
+
+See how the adding actually works - [Add Your Partner]()
+
+### 2. Know exactly what your financial status is
+![YNAD Cards](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/ynad_cards.png)
+
+### 3. Visualize spending patterns via graphs and tables
+In YNAD you will be able to view the following
+1. Cashflow
+![Cashflow](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/cashflow.png)
+2. Bank Balances
+![Bank Balances](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/bank_balances.png)
+3. Expenses by Category Group
+![Expenses By Categories](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/expenses_by_categories.png)
+
+### 4. Pay close attention to your bank activities.
+Get a list of incomes and expenses for the past week. This helps analyze if you happen to see a charge that you don't recognize. This is particularly helpful if you add your transactions to YNAB every week rather than every day.
+![Last Week](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/last_week.png)
