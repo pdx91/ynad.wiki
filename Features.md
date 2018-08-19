@@ -2,7 +2,6 @@ YNAD (You Need A Dashboard) is primarily a read-only tool to be used in compleme
 
 ### 1. Add your partner to view each other's spendings (and together, make better spending decisions)
 You can add your partner to YNAD and view each other's dashboards.
-![Dashboard](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/dashboard-full.png)
 
 Note that in order to add your partner, your partner will need to be an active YNAB subscriber. If they are not, this is a great opportunity to get them signed up and start budgeting away with you!
 
