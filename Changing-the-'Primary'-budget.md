@@ -7,6 +7,6 @@ You can select your other budget by simply selecting the one you want from the d
 
 To change the Primary budget itself, click on your name on the top right on the navigation bar.
 `Account > Budgets` and click `Set Primary` for the budget you want to set as primary.
-![Make primary](https://github.com/pradyumna2905/ynad/blob/master/app/assets/images/wiki/primary_budget_selection.png)
+![Make primary](https://github.com/pradyumna2905/ynad/blob/master/app/assets/images/wiki/primary_budget_selection1.png)
 
 **Note:** If you have added a partner, they will only be able to view information from your primary budget.
