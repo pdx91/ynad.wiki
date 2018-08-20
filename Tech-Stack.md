@@ -1,5 +1,3 @@
-# YNAD Tech Stack
-
 ### Technologies used
 1. **Ruby on Rails** as primary application backend
 2. **PostgreSQL** as data store
