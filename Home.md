@@ -1,4 +1,6 @@
-Welcome to the ynad wiki!
+Welcome to the YNAD wiki!
+
+[Visit YNAD](https://ynad.herokuapp.com/)
 
 ## Table of contents
 
