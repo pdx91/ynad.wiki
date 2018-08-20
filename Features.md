@@ -16,12 +16,12 @@ Get a quick glance of your net worth, current month's income and expenses.
 
 1. [Cashflow](https://github.com/pradyumna2905/ynad/wiki/Cashflow)
 ![Cashflow](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/cashflow.png)
-2. Bank Balances
+2. [Bank Balances](https://github.com/pradyumna2905/ynad/wiki/Bank-Balances)
 ![Bank Balances](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/bank_balances.png)
-3. Expenses by Category Group
+3. [Expenses by Categories](https://github.com/pradyumna2905/ynad/wiki/Expenses-by-Categories)
 ![Expenses By Categories](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/expenses_by_categories.png)
 
-### 4. Monitor your most recent bank activities
+### 4. [Monitor your most recent bank activities](https://github.com/pradyumna2905/ynad/wiki/Recent-bank-activity)
 Get a list of your incomes and expenses for the past week.
 
 
