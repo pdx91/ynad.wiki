@@ -35,6 +35,9 @@ Emails are sent out when you Add your Partner. By default, YNAD uses [Sendgrid](
 2. Sendgrid is not enabled in development mode by default, but you can enable it in `config/environments/development.rb`. Development will use `letter_opener`. That means, when an email is sent in development mode, you can view the email by going to `localhost:5000/letter_opener`.
 
 
+---
+If you are interested in YNAD tech stack, see [YNAD Tech Stack](https://github.com/pradyumna2905/ynad/wiki/Tech-Stack)
+
 
 
 
