@@ -1,9 +1,10 @@
 # Expenses by Categories
 
-You can view your expenses by categories in YNAD as a pie chart. Note that 'Categories' in YNAD are 'Category Groups' in YNAB.
+You can view your expenses by categories in YNAD as a pie chart. Note that 'Categories' in YNAD are called 'Category Groups' in YNAB.
 
-Viewing this will help you analyze where you are spending most of your money.
+This will help you evaluate your expense distribution and identify areas where you might be able to save more.
 
+---
 ### Pro-tip
 
 You can click on the Category names to exclude them from the pie chart.
