@@ -1,3 +1,5 @@
+If you are looking to try YNAD with existing credentials, please visit [YNAD](https://ynad.herokuapp.com/) and see [Using YNAB with mock data](https://github.com/pradyumna2905/ynad/wiki/Using-YNAD-with-mock-data)
+
 If you want to try YNAB before you sign up online, you can choose to clone this repo and test it out.
 
 Please note that you might require some familiarity with Ruby on Rails.
