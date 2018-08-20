@@ -8,5 +8,7 @@ Welcome to the ynad wiki!
     * [Cashflow](https://github.com/pradyumna2905/ynad/wiki/Cashflow)
     * [Bank Balances](https://github.com/pradyumna2905/ynad/wiki/Bank-Balances)
     * [Expenses by Categories](https://github.com/pradyumna2905/ynad/wiki/Expenses-by-Categories)
+* [Using YNAD with mock data](https://github.com/pradyumna2905/ynad/wiki/Using-YNAD-with-mock-data)
+* [Using YNAD locally with YNAB (Development setup)](https://github.com/pradyumna2905/ynad/wiki/Using-YNAD-locally-with-YNAB)
 * [Tech Stack](https://github.com/pradyumna2905/ynad/wiki/Tech-Stack)
 * [Caveats](https://github.com/pradyumna2905/ynad/wiki/Caveats)
