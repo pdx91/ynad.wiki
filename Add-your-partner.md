@@ -1,14 +1,14 @@
 #  How it works?
 
-* You can add your partner to start sharing your cashflow, net worth, etc. To do that, click on the 'Add your Partner' icon on the navigation bar on the top right. You will be redirected to this form.
+1. You can add your partner to start sharing your cashflow, net worth, etc. To do that, click on the 'Add your Partner' icon on the navigation bar on the top right. You will be redirected to this form.
 
 ![Add your partner form](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/add_your_partner.png)
 
-* Once you submit the form, your partner will receive an invitation email to sign up for YNAD.
+2. Once you submit the form, your partner will receive an invitation email to sign up for YNAD.
 
 ![Add your partner email](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/add_your_partner_email.png)
 
-* After your partner signs up and connects their YNAB account, you will now be able to see each other's dashboards. A navigation tab at the top of the dashboard will allow you to toggle between you and your partner's dashboard.
+3. After your partner signs up and connects their YNAB account, you will now be able to see each other's dashboards. A navigation tab at the top of the dashboard will allow you to toggle between you and your partner's dashboard.
 
 ![Add your partner navigation tab](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/add_your_partner_navtab.png)
 
