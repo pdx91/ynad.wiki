@@ -6,6 +6,6 @@ YNAD is built for the [YNAB API Contest](https://www.youneedabudget.com/contest-
 
 YNAD aggregates your YNAB data and presents various elements and pieces of information that will be helpful in making wiser spending decisions.
 
-Here's a sample dashboard
+Here's a sample dashboard.
 
 ![Dashboard](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/dashboard-full.png)
