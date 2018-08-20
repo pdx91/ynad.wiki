@@ -8,7 +8,7 @@
 
 ![Add your partner email](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/add_your_partner_email.png)
 
-* After your partner signs up and connects their YNAB account, you will now be able to see each other's dashboards. A navigation tab at the top of the dashboard, will allow you to toggle between you and your partner's dashboard.
+* After your partner signs up and connects their YNAB account, you will now be able to see each other's dashboards. A navigation tab at the top of the dashboard will allow you to toggle between you and your partner's dashboard.
 
 ![Add your partner navigation tab](https://raw.githubusercontent.com/pradyumna2905/ynad/master/app/assets/images/wiki/add_your_partner_navtab.png)
 
