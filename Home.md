@@ -14,3 +14,4 @@ Welcome to the YNAD wiki!
 * [Using YNAD locally with YNAB (Development setup)](https://github.com/pradyumna2905/ynad/wiki/Using-YNAD-locally-with-YNAB)
 * [Tech Stack](https://github.com/pradyumna2905/ynad/wiki/Tech-Stack)
 * [Caveats](https://github.com/pradyumna2905/ynad/wiki/Caveats)
+* [Privacy](https://github.com/pradyumna2905/ynad/wiki/Privacy-Policy)
